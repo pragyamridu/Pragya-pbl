@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SmartMeet Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">👥 SmartMeet</div>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="search">
+        <div id="searchDropdown" class="dropdown">
+            <div>Nearby Groups</div>
+            <div>Active Meetings</div>
+            <div>Campus Map</div>
+            <div>Friends Online</div>
+        </div>
+    </div>
+
+    <div class="icons">
+        <span onclick="toggleNotifications()">🔔</span>
+        <span onclick="toggleProfile()">👤</span>
+    </div>
+</header>
+
+<!-- NOTIFICATION PANEL -->
+<div id="notificationPanel" class="side-panel">
+    <h3>Notifications</h3>
+    <p>Meeting starts in 5 mins</p>
+    <p>2 members arrived</p>
+</div>
+
+<!-- PROFILE PANEL -->
+<div id="profilePanel" class="side-panel right">
+    <h3>Profile</h3>
+    <p>Name: Pragya </p>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <div class="text-section">
+        <h1>Connect.<br>Coordinate.<br>Navigate.</h1>
+
+        <button class="btn" onclick="toggleGroup()">Create group</button>
+
+        <button class="btn secondary" onclick="openAI()">AI Help!</button>
+
+    </div>
+
+   <div class="map-section">
+    <img src="map.png" class="map-image">
+    <div class="pin"></div>
+    <button class="btn map-btn" onclick="openMap()">Open maps</button>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

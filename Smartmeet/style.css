@@ -1,0 +1,89 @@
+/* Reset default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Background gradient */
+body {
+    height: 100vh;
+    background: linear-gradient(to right, #6ec6c5, #d4e1e1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Center container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login card */
+.login-box {
+    background: #f3ecd9;
+    width: 350px;
+    padding: 40px;
+    border-radius: 40px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Title */
+#title {
+    margin-bottom: 25px;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+/* Input fields */
+.login-box input {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border: none;
+    background: #e8e8e8;
+    font-size: 16px;
+}
+
+/* Button */
+.login-box button {
+    margin-top: 15px;
+    padding: 12px 35px;
+    border-radius: 25px;
+    border: none;
+    background: #8dd3d7;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: #3bb3bd;
+    color: white;
+}
+
+/* Message text */
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.zoom {
+    transform: scale(1.1);
+}
+.switch {
+    font-size: 13px;
+    margin-top: 5px;
+    text-align: right;
+    cursor: pointer;
+    color: #555;
+}
+
+.switch:hover {
+    color: #000;
+}
+

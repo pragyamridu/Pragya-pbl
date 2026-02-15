@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartMeet Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="login-box">
+
+        <h1 id="title">👥 SmartMeet</h1>
+
+        <!-- Email Login Section -->
+        <div id="emailLogin">
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Password">
+            <p class="switch" onclick="showPhoneLogin()">Use Phone no</p>
+        </div>
+
+        <!-- Phone Login Section -->
+        <div id="phoneLogin" style="display:none;">
+            <input type="text" id="phone" placeholder="Phone number">
+            <input type="text" id="otp" placeholder="Enter OTP">
+            <p class="switch" onclick="showEmailLogin()">Use Email</p>
+        </div>
+
+        <button onclick="login()">Login</button>
+        <p id="message"></p>
+
+    </div>
+</div>
+
+<script type="module">
+
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.9.0/firebase-app.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyBIYhPaUfakThH1dAOLck05Ty1uikYTSCM",
+    authDomain: "smartmeet-4fcf9.firebaseapp.com",
+    projectId: "smartmeet-4fcf9",
+    storageBucket: "smartmeet-4fcf9.firebasestorage.app",
+    messagingSenderId: "522662041548",
+    appId: "1:522662041548:web:75f63afad95fb97e072f69"
+  };
+
+  const app = initializeApp(firebaseConfig);
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

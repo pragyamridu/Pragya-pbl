@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SmartMeet AI Help</title>
+<style>
+
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #6ec6c5, #d4e1e1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.chat-container {
+    width: 400px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-box {
+    height: 300px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+.message {
+    margin: 5px 0;
+}
+
+.user {
+    text-align: right;
+    color: blue;
+}
+
+.bot {
+    text-align: left;
+    color: green;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #6ec6c5;
+    cursor: pointer;
+}
+
+</style>
+</head>
+<body>
+
+<div class="chat-container">
+
+<h2>🤖 SmartMeet AI</h2>
+
+<div class="chat-box" id="chatBox"></div>
+
+<input type="text" id="userInput" placeholder="Ask about weather or traffic...">
+<button onclick="sendMessage()">Send</button>
+
+</div>
+
+<script>
+
+function sendMessage() {
+
+    const input = document.getElementById("userInput");
+    const chatBox = document.getElementById("chatBox");
+    const userText = input.value.toLowerCase();
+
+    if (!userText) return;
+
+    chatBox.innerHTML += `<div class="message user">${input.value}</div>`;
+
+    let botResponse = "I'm not sure. Try asking about weather or traffic.";
+    if (userText.includes("weather")) {
+        botResponse = "🌤 Weather Prediction: Mostly sunny with 28°C. Light winds expected.";
+    }
+    else if (userText.includes("traffic")) {
+        botResponse = "🚗 Traffic Update: Moderate congestion. Estimated delay 10-15 minutes.";
+    }
+
+
+    else if (userText.includes("best time")) {
+        botResponse = "🕒 Best travel time: After 6 PM when traffic reduces.";
+    }
+
+    chatBox.innerHTML += `<div class="message bot">${botResponse}</div>`;
+
+    chatBox.scrollTop = chatBox.scrollHeight;
+
+    input.value = "";
+}
+
+</script>
+
+</body>
+</html>
